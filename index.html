@@ -1,0 +1,280 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIFA World Cup 2026 — Álbum Digital Interativo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION -->
+<div class="topnav">
+  <div class="nav-logo">
+    <div class="logo-icon">🏆</div>
+    <div>FIFA WORLD CUP 2026</div>
+  </div>
+  <div class="nav-links">
+    <button class="nav-btn active" onclick="showSec('home',this)">HOME</button>
+    <button class="nav-btn" onclick="showSec('cities',this)">CITIES</button>
+    <button class="nav-btn" onclick="showSec('sorteio',this)">SORTEIO</button>
+    <button class="nav-btn" onclick="showSec('album',this)">ALBUM</button>
+    <button class="nav-btn" onclick="showSec('quiz',this)">QUIZ</button>
+    <button class="nav-btn" onclick="showSec('hist',this)">HISTÓRICO</button>
+  </div>
+  <div class="nav-actions">
+    <button class="btn-login" onclick="mostrarLoginModal('login')">Login</button>
+    <button class="btn-signup" onclick="mostrarLoginModal('register')">SIGN UP</button>
+  </div>
+</div>
+
+<!-- APP WRAPPER -->
+<div class="app-wrap">
+
+  <!-- ===== HOME ===== -->
+  <div id="sec-home" class="sec active">
+    <div class="hero">
+      <div class="hero-bg-glow"></div>
+      <p class="hero-subtitle-pre">⚽ Edição Especial 2026</p>
+      <p class="hero-title">FIFA WORLD CUP 2026</p>
+      <p class="hero-tagline">THE WORLD'S GREATEST FOOTBALL EXPERIENCE STARTS NOW.</p>
+      <div class="countdown">
+        <div class="cd-box"><div class="cd-num" id="cd-d">--</div><div class="cd-label">DIAS</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-box"><div class="cd-num" id="cd-h">--</div><div class="cd-label">HORAS</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-box"><div class="cd-num" id="cd-m">--</div><div class="cd-label">MIN</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-box"><div class="cd-num" id="cd-s">--</div><div class="cd-label">SEG</div></div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showSec('quiz',null)">🏆 START QUIZ</button>
+        <button class="btn-outline" onclick="showSec('cities',null)">🌍 EXPLORE HOST CITIES</button>
+      </div>
+      <div class="hero-cards">
+        <div class="hero-player-card"><div class="hpc-flag">🇺🇸</div><div class="hpc-name">GRUPO J</div><div class="hpc-num">J</div></div>
+        <div class="hero-player-card"><div class="hpc-flag">🇪🇸</div><div class="hpc-name">GRUPO H</div><div class="hpc-num">H</div></div>
+        <div class="hero-player-card"><div class="hpc-flag">🇨🇦</div><div class="hpc-name">SEDE</div><div class="hpc-num">26</div></div>
+        <div class="hero-player-card"><div class="hpc-flag">🇧🇷</div><div class="hpc-name">5x CAMPEÃO</div><div class="hpc-num">5</div></div>
+        <div class="hero-player-card"><div class="hpc-flag">🇺🇸</div><div class="hpc-name">GRUPO H</div><div class="hpc-num">H</div></div>
+      </div>
+    </div>
+
+    <div class="destinations">
+      <p class="section-title">EXPERIENCE THE DESTINATIONS</p>
+      <p class="section-sub">3 países sede · 16 cidades · 48 seleções</p>
+      <div class="country-cards">
+        <div class="country-card" onclick="showSec('cities',null)">
+          <div class="cc-flag">🇺🇸</div>
+          <div class="cc-name">USA</div>
+          <div class="cc-cities">11 cidades · 11 estádios</div>
+        </div>
+        <div class="country-card" onclick="showSec('cities',null)">
+          <div class="cc-flag">🇲🇽</div>
+          <div class="cc-name">MÉXICO</div>
+          <div class="cc-cities">3 cidades · 3 estádios</div>
+        </div>
+        <div class="country-card" onclick="showSec('cities',null)">
+          <div class="cc-flag">🇨🇦</div>
+          <div class="cc-name">CANADÁ</div>
+          <div class="cc-cities">2 cidades · 2 estádios</div>
+        </div>
+      </div>
+
+      <p class="stadiums-title">ESTÁDIOS SEDE DA COPA 2026</p>
+      <div class="stadiums-scroll" id="stadiums-home"></div>
+    </div>
+
+    <div class="legacy">
+      <p class="legacy-title">BUILD YOUR WORLD CUP LEGACY</p>
+      <p class="legacy-sub">Colecione cards lendários, desbloqueie figurinhas exclusivas, crie o álbum definitivo</p>
+      <button class="btn-cta" onclick="showSec('album',null)">📘 OPEN MY ALBUM</button>
+    </div>
+    <div style="height:30px;"></div>
+  </div>
+
+  <!-- ===== CITIES ===== -->
+  <div id="sec-cities" class="sec">
+    <div class="cities-wrap">
+      <p class="section-title" style="margin-bottom:4px;">HOST NATIONS</p>
+      <p class="section-sub" style="margin-bottom:24px;">3 países · 16 cidades · 48 seleções · Copa mais expandida da história</p>
+      <div class="cities-grid">
+        <div class="city-detail">
+          <div class="cd-header">
+            <div class="cd-flag-big">🇺🇸</div>
+            <div><div class="cd-country">ESTADOS UNIDOS</div><div class="cd-info">11 cidades sede</div></div>
+          </div>
+          <ul class="city-list">
+            <li><div class="city-dot"></div>New York / New Jersey — MetLife Stadium</li>
+            <li><div class="city-dot"></div>Los Angeles — SoFi Stadium</li>
+            <li><div class="city-dot"></div>Dallas — AT&T Stadium</li>
+            <li><div class="city-dot"></div>San Francisco — Levi's Stadium</li>
+            <li><div class="city-dot"></div>Seattle — Lumen Field</li>
+            <li><div class="city-dot"></div>Miami — Hard Rock Stadium</li>
+            <li><div class="city-dot"></div>Atlanta — Mercedes-Benz Stadium</li>
+            <li><div class="city-dot"></div>Houston — NRG Stadium</li>
+            <li><div class="city-dot"></div>Kansas City — Arrowhead Stadium</li>
+            <li><div class="city-dot"></div>Philadelphia — Lincoln Financial Field</li>
+            <li><div class="city-dot"></div>Boston — Gillette Stadium</li>
+          </ul>
+        </div>
+        <div class="city-detail">
+          <div class="cd-header">
+            <div class="cd-flag-big">🇲🇽</div>
+            <div><div class="cd-country">MÉXICO</div><div class="cd-info">3 cidades sede</div></div>
+          </div>
+          <ul class="city-list">
+            <li><div class="city-dot"></div>Cidade do México — Estádio Azteca</li>
+            <li><div class="city-dot"></div>Guadalajara — Estádio Akron</li>
+            <li><div class="city-dot"></div>Monterrey — Estádio BBVA</li>
+          </ul>
+        </div>
+        <div class="city-detail">
+          <div class="cd-header">
+            <div class="cd-flag-big">🇨🇦</div>
+            <div><div class="cd-country">CANADÁ</div><div class="cd-info">2 cidades sede</div></div>
+          </div>
+          <ul class="city-list">
+            <li><div class="city-dot"></div>Toronto — BMO Field</li>
+            <li><div class="city-dot"></div>Vancouver — BC Place</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <p class="section-title" style="margin-bottom:8px;">ESTÁDIOS</p>
+      <div class="stadiums-scroll" id="stadiums-cities"></div>
+      <div style="height:30px;"></div>
+    </div>
+  </div>
+
+  <!-- ===== SORTEIO ===== -->
+  <div id="sec-sorteio" class="sec">
+    <div class="sorteio-container">
+      <p class="section-title">ROLETA DE FIGURINHAS</p>
+      <p class="section-sub">Tente a sorte para ganhar novos craques e raspe para revelar!</p>
+      <div class="sorteio-layout">
+        <div class="sorteio-controles">
+          <p class="status-album" id="status-contador">Figurinhas: 0 / 0</p>
+          <button class="btn-primary" id="btn-sortear" onclick="iniciarSorteioRoleta()">
+            🎰 GIRAR ROLETA
+          </button>
+        </div>
+        <div class="scratch-card-wrapper" id="card-wrapper">
+          <div class="card-under" id="dados-jogador-sorteado">
+            <div class="player-flag-group" id="card-selecao">??</div>
+            <div class="player-photo-placeholder">👤</div>
+            <div class="player-name" id="card-nome">Aperte em Girar</div>
+            <div class="player-pos" id="card-posicao">Posição</div>
+            <div class="player-stats">
+              <div class="stat-box"><span class="stat-val" id="card-partidas">-</span><span>Partidas</span></div>
+              <div class="stat-box"><span class="stat-val" id="card-principal">-</span><span>Gols/Val</span></div>
+            </div>
+          </div>
+          <canvas id="scratch-canvas" width="220" height="310"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ALBUM ===== -->
+  <div id="sec-album" class="sec">
+    <div class="album-sec">
+      <div class="album-header">
+        <p class="album-h">📘 ÁLBUM INTERATIVO DE FIGURINHAS</p>
+        <div class="nav-groups">
+          <button class="btn-group sel" onclick="filtrarGrupo('D',this)">Grupo D</button>
+          <button class="btn-group" onclick="filtrarGrupo('H',this)">Grupo H</button>
+          <button class="btn-group" onclick="filtrarGrupo('J',this)">Grupo J</button>
+        </div>
+        <div class="nav-teams" id="team-selector"></div>
+      </div>
+      <div id="album-container"></div>
+    </div>
+  </div>
+
+  <!-- ===== QUIZ ===== -->
+  <div id="sec-quiz" class="sec">
+    <div class="quiz-wrap">
+      <div class="quiz-screen qactive" id="qs-intro">
+        <div class="quiz-intro">
+          <p class="quiz-title">🧠 DESAFIO QUIZ</p>
+          <p class="quiz-desc">
+            Teste seus conhecimentos sobre a Copa do Mundo 2026,<br>
+            os grupos, seleções e a história do torneio.<br>
+            São 10 perguntas. Você está pronto?
+          </p>
+          <button class="btn-primary" style="font-size:1rem;padding:15px 40px;" onclick="iniciarQuiz()">▶ INICIAR DESAFIO</button>
+        </div>
+      </div>
+      <div class="quiz-screen" id="qs-question">
+        <div class="q-progress">
+          <div class="q-prog-bar"><div class="q-prog-fill" id="q-fill" style="width:0%"></div></div>
+          <p class="q-prog-text"><span id="q-num">1</span>/10</p>
+        </div>
+        <p class="q-badge" id="q-cat">CATEGORIA</p>
+        <p class="q-text" id="q-text">Pergunta aqui...</p>
+        <div class="q-options" id="q-options"></div>
+      </div>
+      <div class="quiz-screen" id="qs-result">
+        <div class="q-result">
+          <div class="score-ring">
+            <div class="score-num" id="r-score">0</div>
+            <div class="score-den">de 10</div>
+          </div>
+          <p class="score-msg" id="r-msg">Resultado</p>
+          <p class="score-sub" id="r-sub">Descrição</p>
+          <button class="btn-primary" onclick="reiniciarQuiz()">🔄 JOGAR NOVAMENTE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HISTÓRICO ===== -->
+  <div id="sec-hist" class="sec">
+    <div class="historico-wrap">
+      <p class="section-title" style="margin-bottom:4px;">HISTÓRICO DAS COPAS</p>
+      <p class="section-sub" style="margin-bottom:20px;">Todos os campeões mundiais desde 1930</p>
+      <div class="copa-grid" id="copa-grid"></div>
+      <div style="height:30px;"></div>
+    </div>
+  </div>
+
+</div><!-- end app-wrap -->
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <button class="bnav-btn" onclick="showSec('cities',null)"><div class="bnav-icon">🏟️</div>ESTÁDIOS</button>
+  <button class="bnav-btn" onclick="showSec('album',null)"><div class="bnav-icon">✔</div>TIMES</button>
+  <button class="bnav-btn" onclick="showSec('quiz',null)"><div class="bnav-icon">🧠</div>QUIZZES</button>
+  <button class="bnav-btn active" onclick="showSec('album',null)"><div class="bnav-icon">📘</div>ÁLBUM</button>
+  <button class="bnav-btn" onclick="showSec('hist',null)"><div class="bnav-icon">📊</div>STATS</button>
+</div>
+
+<div id="login-modal" class="modal-overlay" style="display:none;">
+  <div class="modal-card">
+    <div class="modal-header">
+      <p id="modal-title">Login</p>
+      <button class="modal-close" onclick="fecharLoginModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <form id="auth-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="auth-username">Usuário</label>
+          <input id="auth-username" type="text" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="auth-password">Senha</label>
+          <input id="auth-password" type="password" autocomplete="current-password" required />
+        </div>
+        <button class="btn-primary" id="auth-submit" type="button" onclick="processarAuth()">Entrar</button>
+      </form>
+      <p class="auth-switch" id="auth-switch-text">Não tem conta? <button class="link-button" onclick="trocarModoAuth('register')">Registrar</button></p>
+      <p class="auth-error" id="auth-error"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
